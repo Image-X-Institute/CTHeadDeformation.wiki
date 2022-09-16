@@ -12,7 +12,7 @@ StructureFile = "J://HNSCCData/HNSCC-01-0001/12-05-1998-RT SIMULATION-43582/1.00
 ```
 
 ## Creating a New Json File - Head Rotation 
-The Json file contains all of the information needed to create the required deformation. We have included [examples](https://github.sydney.edu.au/ACRF-Image-X-Institute/CTHeadDeformation/tree/master/examples) of json files that can be used to create different deformations. For a simple head rotation, the Json file should be of the format:
+The Json file contains all of the information needed to create the required deformation. We have included [examples](https://github.com/ACRF-Image-X-Institute/CTHeadDeformation/tree/main/examples) of json files that can be used to create different deformations. For a simple head rotation, the Json file should be of the format:
 ```
 {
 	"name": "", 
@@ -42,7 +42,7 @@ To save our deformed CT Volume to the directory "J://HNSCCData/HNSCC-01-0001/12-
 }
 ```
 Then we can load the dicom data from the InputDirectory into a 3D visual software such as [Slicer](https://www.slicer.org/) to view the original CT volume. Using this software we can get the voxel values for the required anatomical landmarks. More information on how to locate the anatomical landmarks required is provided [here](https://github.sydney.edu.au/ACRF-Image-X-Institute/CTHeadDeformation/wiki/Locating-Anatomical-Landmarks)
-![An Example of the HNSCC-01-0001 volume loaded into slicer](https://github.sydney.edu.au/ACRF-Image-X-Institute/CTHeadDeformation/blob/master/docs/SlicerEg.png)
+![An Example of the HNSCC-01-0001 volume loaded into slicer](https://github.com/ACRF-Image-X-Institute/CTHeadDeformation/blob/main/docs/SlicerEg.png)
 The Json file then becomes:
 ```
 {
