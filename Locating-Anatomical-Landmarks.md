@@ -1,4 +1,4 @@
-Anatomical landmarks are required to be identified for each CT scan prior to the deformation. The landmark voxel location is entered into the [json info file](https://github.sydney.edu.au/ACRF-Image-X-Institute/CTHeadDeformation/wiki/Json-File-Format). 
+Anatomical landmarks are required to be identified for each CT scan prior to the deformation. The landmark voxel location is entered into the [json info file](https://github.com/ACRF-Image-X-Institute/CTHeadDeformation/wiki/Json-File-Format). 
 The location of vertebrae in a CT scan is shown in the figure below:
 
 ![Vertebrae locations in different Sagittal slices of a CT scan ](https://github.com/ACRF-Image-X-Institute/CTHeadDeformation/blob/main/docs/VertebraeLocations.png)
