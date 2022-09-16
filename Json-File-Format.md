@@ -1,4 +1,4 @@
-The information used to create the head deformations are inputted using a .json script. There are multiple examples of json scripts in the [examples](https://github.sydney.edu.au/ACRF-Image-X-Institute/CTHeadDeformation/tree/master/examples) folder. 
+The information used to create the head deformations are inputted using a .json script. There are multiple examples of json scripts in the [examples](https://github.com/ACRF-Image-X-Institute/CTHeadDeformation/tree/main/examples) folder. 
 
 # Json File Variable
 The input variables that can be used for the input json script are shown below:
