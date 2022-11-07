@@ -5,6 +5,9 @@ You may need to install the platipy module separately. This can be done using pi
 
 # Running the Code
 
+## Is there a code for modifying the elastix parameter files or do I have to do it manually? 
+In [deformation.py](https://github.com/ACRF-Image-X-Institute/CTHeadDeformation/blob/main/DeformHeadCT/deformation.py) there is a function ModifyElastixParameterFile which allows you to change parameters in the elastix file. 
+
 ## When running the main deformation script I get an error "JSONDecodeError: Invalid \escape"
 This means that the json file is not formatted properly. Ensure all file paths have a forward slash '/' instead of a backward slash '\'. All json items should have a comma after them, with the exception of the final item.  
 
