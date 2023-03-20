@@ -11,6 +11,9 @@ In [deformation.py](https://github.com/ACRF-Image-X-Institute/CTHeadDeformation/
 ## When running the main deformation script I get an error "JSONDecodeError: Invalid \escape"
 This means that the json file is not formatted properly. Ensure all file paths have a forward slash '/' instead of a backward slash '\'. All json items should have a comma after them, with the exception of the final item.  
 
+## I get an error "Description: itk::ERROR: itk::ERROR: ElastixMain(0x55d536a90540): The following component could not be created: OpenCLResampler"
+This error is because the elastix parameter file that is being used assumes the computer has access to a GPU. Either run on a computer with a GPU, or modify the elastix parameter that is being used (i.e. alter the "OpenCLResamplerUseOpenCL" and "Resampler" parameters). However this code has not been tested with alternate resamplers. 
+
 # Code output
 
 ## The output deformation is different to what I thought it should be
