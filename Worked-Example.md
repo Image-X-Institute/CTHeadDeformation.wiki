@@ -111,7 +111,8 @@ from DeformHeadCT.DeformVolume import DeformationScript
 
 InputJsonFile = DeformationInfo.json #Change to match the file path for the json files created earlier.
 
-elastixParamFile = 'CTHeadDeformation/examples/Elastix_BSpline_OpenCL_RigidPenalty.txt'   #Pathway to the elastix parameter file in the examples directory 
+#Pathway to the elastix parameter file in the examples directory 
+elastixParamFile = 'CTHeadDeformation/examples/Elastix_BSpline_OpenCL_RigidPenalty.txt'   
 
 DeformationScript(InputJsonFile,RegParamFile=elastixParamFile)
 
